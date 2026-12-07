@@ -1,2 +1,5 @@
 [core]
     no_scm = True
+    remote = <remote_name>
+['remote "<remote_name>"']
+    url = ../<REMOTE_URL>
