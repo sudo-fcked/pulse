@@ -1,4 +1,5 @@
 outs:
-- md5: e7d6c5b4a3f2e1d0c9b8a7f6e5d4c3b2
-  size: 198420
+- md5: d02bbd5df9375dc0f479a136175ef0e9
+  size: 412653
   path: latenet.pt
+  hash: md5
