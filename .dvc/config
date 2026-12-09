@@ -1,5 +1,8 @@
 [core]
     no_scm = True
-    remote = <remote_name>
+    remote = r2
 ['remote "<remote_name>"']
     url = ../<REMOTE_URL>
+['remote "r2"']
+    url = s3://dvc
+    endpointurl = https://0b06da7dfd59143146a6e2d613ecdccf.r2.cloudflarestorage.com
