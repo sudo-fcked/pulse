@@ -5,4 +5,4 @@
     url = ../<REMOTE_URL>
 ['remote "r2"']
     url = s3://dvc
-    endpointurl = https://0b06da7dfd59143146a6e2d613ecdccf.r2.cloudflarestorage.com/dvc
+    endpointurl = https://0b06da7dfd59143146a6e2d613ecdccf.r2.cloudflarestorage.com
